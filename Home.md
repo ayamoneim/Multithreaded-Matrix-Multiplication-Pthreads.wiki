@@ -5,6 +5,9 @@
 Implement a multi-threaded matrix multiplication program.The input to the program is two matrixes A(x*y) and B(y*z) that are read from corresponding ﬁles. The output is a matrix C(x*z) that is written to an output ﬁle. A parallelized version of matrix multiplication can be done using one of these two methods: 
 (1) a thread computes each row in the output C matrix, or 
 (2) a thread computes each element in the output C matrix.
+
+***
+
 **# Requirements** 
 
 ***
@@ -21,3 +24,5 @@ Implement a multi-threaded matrix multiplication program.The input to the progra
 • Use threads to calculate the matrix that results from multiplying the input two matrices. 
 • Output the resulting matrix in a ﬁle. 
 • Output the number of threads created and the time taken on the standout.
+
+***
